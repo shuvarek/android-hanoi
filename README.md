@@ -32,6 +32,8 @@ Dotknij słupka, aby wybrać górny krążek, a potem dotknij słupka docelowego
 
 APK znajdziesz w `app/build/outputs/apk/debug/`.
 
+Uwaga: `gradle/wrapper/gradle-wrapper.jar` to plik binarny. Jeśli nie ma go w repozytorium, wygeneruj wrapper poleceniem `gradle wrapper --gradle-version 8.9` (wymaga lokalnego Gradle) lub otwórz projekt w Android Studio i pozwól mu zsynchronizować projekt.
+
 Testy jednostkowe logiki gry:
 
 ```bash

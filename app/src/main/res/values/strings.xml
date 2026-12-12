@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wieże Hanoi</string>
+    <string name="moves_label">Ruchy: %1$d (min. %2$d)</string>
+    <string name="undo">Cofnij</string>
+    <string name="new_game">Nowa gra</string>
+    <string name="disk_count">Liczba krążków</string>
+    <string name="invalid_move">Nie można położyć większego krążka na mniejszym</string>
+    <string name="win_title">Gratulacje!</string>
+    <string name="win_text">Rozwiązałeś układankę w %1$d ruchach. Minimum to %2$d.</string>
+    <string name="close">Zamknij</string>
+</resources>

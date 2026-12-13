@@ -1,0 +1,1 @@
+Classic Tower of Hanoi puzzle — move all disks to the rightmost peg.

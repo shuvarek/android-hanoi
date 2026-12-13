@@ -1,0 +1,1 @@
+Initial version: interactive Tower of Hanoi board, 3-8 disks, move counter with minimum-move indicator, undo, illegal-move hints, win dialog, light/dark themes.

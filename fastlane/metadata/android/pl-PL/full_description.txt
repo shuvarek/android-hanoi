@@ -1,0 +1,24 @@
+Wieże Hanoi to klasyczna łamigłówka matematyczna, teraz na Twoim urządzeniu z Androidem — darmowa, otwartoźródłowa, bez reklam i śledzenia.
+
+## Zasady
+
+Przenieś wszystkie krążki z lewego słupka na prawy:
+- w jednym ruchu przenosisz tylko górny krążek ze słupka,
+- większego krążka nie wolno położyć na mniejszym.
+
+## Jak grać
+
+Dotknij słupka, aby podnieść jego górny krążek, a następnie dotknij słupka docelowego, aby go położyć. Wybrany słupek jest podświetlony, więc zawsze wiesz, co trzymasz.
+
+## Funkcje
+
+- Interaktywna plansza rysowana grafiką wektorową — ostra na każdym ekranie,
+- wybór liczby krążków: od 3 do 8 (układanka z n krążkami wymaga co najmniej 2^n - 1 ruchów),
+- licznik ruchów pokazujący postęp względem matematycznego minimum,
+- nieograniczone cofanie ruchów,
+- podpowiedzi przy nielegalnych ruchach,
+- motywy jasny i ciemny, z dynamicznymi kolorami na Androidzie 12+.
+
+## O projekcie
+
+Logika gry została napisana jako czysty model w Kotlinie z testami jednostkowymi, a interfejs używa Jetpack Compose z Material 3. Pełny kod źródłowy jest dostępny w repozytorium projektu.

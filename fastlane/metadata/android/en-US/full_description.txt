@@ -1,0 +1,24 @@
+Tower of Hanoi is a classic mathematical puzzle, now on your Android device — free, open source, and free of ads or trackers.
+
+## Rules
+
+Move all disks from the leftmost peg to the rightmost peg:
+- move only one disk at a time — always the top disk of a peg,
+- a larger disk may never rest on a smaller one.
+
+## How to play
+
+Tap a peg to pick up its top disk, then tap another peg to drop it. The selected peg is highlighted so you always know what you are holding.
+
+## Features
+
+- Interactive board drawn with vector graphics — crisp on any screen size,
+- choose the number of disks: 3 to 8 (a puzzle with n disks takes at least 2^n - 1 moves),
+- move counter showing your progress against the mathematical minimum,
+- unlimited undo — step back whenever you want,
+- friendly hints on illegal moves,
+- light and dark themes, with dynamic colors on Android 12+.
+
+## About
+
+The game logic is written as a pure, unit-tested Kotlin model, and the UI uses Jetpack Compose with Material 3. The complete source code is available in the project repository.

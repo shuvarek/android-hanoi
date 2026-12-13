@@ -1,0 +1,1 @@
+Pierwsza wersja: interaktywna plansza Wież Hanoi, 3–8 krążków, licznik ruchów z minimalną liczbą ruchów, cofanie, podpowiedzi przy nielegalnych ruchach, okno wygranej, motywy jasny i ciemny.

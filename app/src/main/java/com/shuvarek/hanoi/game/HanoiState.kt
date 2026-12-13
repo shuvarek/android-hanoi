@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 package com.shuvarek.hanoi.game
 
 data class HanoiState(

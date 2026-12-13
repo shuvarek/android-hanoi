@@ -45,3 +45,7 @@ Testy jednostkowe logiki gry:
 - `app/src/main/java/com/shuvarek/hanoi/game/HanoiState.kt` — logika gry (czysty Kotlin, bez zależności Android),
 - `app/src/main/java/com/shuvarek/hanoi/ui/GameScreen.kt` — interfejs w Jetpack Compose,
 - `app/src/test/java/com/shuvarek/hanoi/game/HanoiStateTest.kt` — testy jednostkowe logiki.
+
+## Licencja
+
+Projekt dostępny na licencji [MIT](LICENSE).

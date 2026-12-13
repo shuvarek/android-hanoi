@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 package com.shuvarek.hanoi.game
 
 import org.junit.Assert.assertEquals

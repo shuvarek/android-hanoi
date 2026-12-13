@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 package com.shuvarek.hanoi.ui
 
 import android.os.Build
